@@ -74,7 +74,7 @@ O DER lógico e o modelo conceitual utilizados no projeto estão disponíveis em
 
 ## Evidências
 
-As capturas de tela das atividades realizadas no pgAdmin 4 estão em [docs/evidencias](docs/evidencias/README.md). Elas mostram a configuração do ambiente, criação das tabelas, consultas, atualizações, integridade referencial e o uso de ROLLBACK.
+As capturas selecionadas do pgAdmin 4 estão em [docs/evidencias](docs/evidencias/README.md). A montagem mostra a configuração da conexão, a criação das tabelas, uma consulta com JOIN e o teste de integridade referencial.
 
 ## Dados e privacidade
 
