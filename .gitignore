@@ -1,0 +1,14 @@
+# Credenciais e configurações locais
+.env
+.env.*
+!.env.example
+
+# Backups locais do PostgreSQL
+*.dump
+*.backup
+*.sql.gz
+
+# Arquivos temporários
+*.log
+.DS_Store
+Thumbs.db
